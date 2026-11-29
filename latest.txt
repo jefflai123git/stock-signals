@@ -1,4 +1,4 @@
-SIGNAL REPORT  2026-11-28 08:38 (local time)
+SIGNAL REPORT  2026-11-29 08:38 (local time)
 Scanned 91 symbols: 89 evaluated, 2 without usable data
 ==============================================================================
 
@@ -16,14 +16,12 @@ SELL (3)
 CONFLICT - buy conditions AND a sell rule both true (review manually) (0)
   none
 
-NEAR-BUY - 4 of 5 buy conditions met (21)
+NEAR-BUY - 4 of 5 buy conditions met (20)
   AMEX:IWM               close     273.79 (as of 2026-11-27)  wK/D 29/25  dK/D 49/35  wRSI 47
       -> weekly MACD>0 and >signal
   AMEX:UUUU              close       5.71 (as of 2026-11-27)  wK/D 7/6  dK/D 26/16  wRSI 27
       -> weekly MACD>0 and >signal
-  CMCMARKETS:SILVER      close      43.70 (as of 2026-11-27)  wK/D 8/8  dK/D 15/9  wRSI 33
-      -> weekly MACD>0 and >signal
-  FX_IDC:USDMYR          close       4.11 (as of 2026-11-27)  wK/D 66/58  dK/D 74/77  wRSI 59
+  FX_IDC:USDMYR          close       4.12 (as of 2026-11-28)  wK/D 74/66  dK/D 75/76  wRSI 60
       -> daily SKDJ K>D
   NASDAQ:AAPL            close     358.54 (as of 2026-11-27)  wK/D 77/78  dK/D 66/55  wRSI 65
       -> weekly SKDJ K>D
@@ -57,7 +55,7 @@ NEAR-BUY - 4 of 5 buy conditions met (21)
       -> weekly MACD>0 and >signal
   NYSE:RTX               close     198.48 (as of 2026-11-27)  wK/D 57/52  dK/D 57/44  wRSI 53
       -> weekly MACD>0 and >signal
-  TVC:GOLD               close    3668.50 (as of 2026-11-27)  wK/D 14/13  dK/D 25/18  wRSI 36
+  TVC:GOLD               close    3639.60 (as of 2026-11-27)  wK/D 13/13  dK/D 23/17  wRSI 35
       -> weekly MACD>0 and >signal
 
 NO USABLE DATA (2)
