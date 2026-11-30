@@ -1,27 +1,27 @@
-SIGNAL REPORT  2026-11-29 08:38 (local time)
-Scanned 91 symbols: 89 evaluated, 2 without usable data
+SIGNAL REPORT  2026-11-30 08:37 (local time)
+Scanned 91 symbols: 88 evaluated, 3 without usable data
 ==============================================================================
 
 BUY - all 5 conditions met (0)
   none
 
-SELL (3)
+SELL (2)
   FRED:SOFR              close       3.95 (as of 2026-11-25)  wK/D 77/81  dK/D 84/74  wRSI 67
       -> Sell-2 (daily K >= 75)
   CBOE:BOXX              close     119.22 (as of 2026-11-27)  wK/D 98/99  dK/D 94/97  wRSI 100
       -> Sell-2 (daily K >= 75)
-  NASDAQ:CEG             close     238.10 (as of 2026-11-27)  wK/D 24/30  dK/D 18/22  wRSI 43
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
 
 CONFLICT - buy conditions AND a sell rule both true (review manually) (0)
   none
 
-NEAR-BUY - 4 of 5 buy conditions met (20)
+NEAR-BUY - 4 of 5 buy conditions met (21)
   AMEX:IWM               close     273.79 (as of 2026-11-27)  wK/D 29/25  dK/D 49/35  wRSI 47
       -> weekly MACD>0 and >signal
   AMEX:UUUU              close       5.71 (as of 2026-11-27)  wK/D 7/6  dK/D 26/16  wRSI 27
       -> weekly MACD>0 and >signal
-  FX_IDC:USDMYR          close       4.12 (as of 2026-11-28)  wK/D 74/66  dK/D 75/76  wRSI 60
+  CMCMARKETS:SILVER      close      44.46 (as of 2026-11-29)  wK/D 11/9  dK/D 27/15  wRSI 34
+      -> weekly MACD>0 and >signal
+  FX_IDC:USDMYR          close       4.11 (as of 2026-11-27)  wK/D 66/58  dK/D 74/77  wRSI 59
       -> daily SKDJ K>D
   NASDAQ:AAPL            close     358.54 (as of 2026-11-27)  wK/D 77/78  dK/D 66/55  wRSI 65
       -> weekly SKDJ K>D
@@ -55,10 +55,11 @@ NEAR-BUY - 4 of 5 buy conditions met (20)
       -> weekly MACD>0 and >signal
   NYSE:RTX               close     198.48 (as of 2026-11-27)  wK/D 57/52  dK/D 57/44  wRSI 53
       -> weekly MACD>0 and >signal
-  TVC:GOLD               close    3639.60 (as of 2026-11-27)  wK/D 13/13  dK/D 23/17  wRSI 35
+  TVC:GOLD               close    3709.10 (as of 2026-11-29)  wK/D 19/14  dK/D 35/25  wRSI 37
       -> weekly MACD>0 and >signal
 
-NO USABLE DATA (2)
+NO USABLE DATA (3)
+  NASDAQ:CEG             no data returned
   CBOE:DRAM              insufficient history (35 weeks)
   NASDAQ:SPCX            insufficient history (25 weeks)
 
