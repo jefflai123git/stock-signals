@@ -1,6 +1,6 @@
 # stock-signals
 
-A personal, fully automated **buy/sell signal scanner** for US stocks, ETFs, indices and a few macro series (about 90 symbols). Every morning it downloads fresh prices, calculates three technical indicators on both **weekly** and **daily** charts, applies a fixed set of buy and sell rules, and publishes a plain-text report. A daily Claude task then reads the report and sends a summary that also shows the latest good and bad news for each company on the BUY, NEAR-BUY and SELL lists, as a two-column table (good news on the left, bad news on the right) under the company's name.
+A personal, fully automated **buy/sell signal scanner** for US stocks, ETFs, indices and a few macro series (about 90 symbols). Every morning it downloads fresh prices, calculates three technical indicators on both **weekly** and **daily** charts, applies a fixed set of buy and sell rules, and publishes a plain-text report. A daily Claude task then reads the report and sends you a summary of the changes and current lists.
 
 > Technical-analysis output only. This is not investment advice, and the rules have not been back-tested.
 
@@ -24,9 +24,7 @@ latest.txt / latest.csv  (committed back to this repository)
         |
         v
 The same Claude task waits for the run to finish, reads latest.txt,
-compares it with the previous report, looks up the latest good and bad
-news for every company on the BUY / NEAR-BUY / SELL lists, and sends
-the daily summary.
+compares it with the previous report, and sends the daily summary.
 A second Claude task sends a weekly summary every Saturday morning.
 ```
 
@@ -77,29 +75,11 @@ D   = MA(K, M)         -> "slow line"
 
 Each line shows the latest close, the data date, weekly and daily SKDJ K/D values, and the weekly RSI.
 
-## Daily news tables
-
-The scanner only produces technical signals. The daily Claude task adds the latest company news on top of it. There is no general market-news summary; the message goes straight to the signals.
-
-- **Which symbols:** every individual company on the BUY, NEAR-BUY and SELL lists. ETFs, indices, commodities, currencies, crypto and bond yields (for example IWM, ICLN, UFO, GOLD, SILVER, BTCUSD, USOIL, BOXX, US10Y) have no company news and are listed without a table.
-- **Layout:** directly below each company's name and signal line there is a two-column table, **good news on the left and bad news on the right**.
-
-```
-NASDAQ:AMZN   close 266.93 (as of 2026-11-09)
-
-| Good news                          | Bad news                          |
-|------------------------------------|-----------------------------------|
-| Partnership extended (source, date)| Shares fell 5% in a week (source) |
-```
-
-- **Content rules:** each item is one short line with its date and source name. The task searches the web for news from roughly the past 7 to 14 days, newest first, and prefers company press releases and major news outlets. It writes *none found* for an empty side. When only a headline could be read, and not the article, the item says so. Undated items or items that look older than the window are left out. Where sources disagree, both versions are shown.
-- **No advice:** the news is listed as found. The task adds no recommendations or opinions.
-
 ## Automation
 
 | What | When (Malaysia time) | What it does |
 |---|---|---|
-| **Daily Claude task** ("Daily stock signals from GitHub") | every day, 08:30 | Starts the workflow, waits for it to finish (up to 10 minutes), reads `latest.txt`, compares it with the previous dated report and sends: changes, full BUY and NEAR-BUY lists, SELL count by rule, symbols without data and the data date. For every company on the BUY, NEAR-BUY and SELL lists it also adds a good-news / bad-news table (see *Daily news tables*). It marks the report STALE and says why if the run failed or did not finish. |
+| **Daily Claude task** ("Daily stock signals from GitHub") | every day, 08:30 | Starts the workflow, waits for it to finish (up to 10 minutes), reads `latest.txt`, compares it with the previous dated report and sends: changes, full BUY and NEAR-BUY lists, SELL count by rule, symbols without data and the data date. It does not include company news. It marks the report STALE and says why if the run failed or did not finish. |
 | **Weekly Claude task** ("Weekly stock signal summary") | every Saturday, about 09:00 | Read-only. Compares the newest report (Friday's US close) with the report from a week earlier and lists new and dropped BUY, SELL (by rule) and NEAR-BUY symbols, plus symbols that entered and left a list during the week. |
 
 The workflow has no schedule of its own: GitHub's scheduler can start jobs hours late, which is why the Claude task starts it. If the Claude task cannot start a run, its message says the report is STALE and gives the cause; you can then start the workflow by hand from the **Actions** tab.
@@ -139,6 +119,5 @@ python signals.py --symbols NVDA,AAPL   # quick test
 - **Data source:** Yahoo Finance via `yfinance` is free but unofficial; occasional gaps or outages can happen. SOFR comes from FRED as a single daily value, so its SKDJ is approximate.
 - **GitHub schedules can run late**, sometimes by hours (the first scheduled run here started about 6 hours late), so the workflow has no schedule of its own. Runs started through the API start within seconds, which is why the Claude task triggers the workflow.
 - **Same-day re-runs:** starting the workflow again on the same day overwrites that day's dated report with fresh data and commits it.
-- **News tables are only as good as the search.** The search tool can return headlines without article text, dates can be missing, and some items may refer to an earlier quarter. The tables say when this is the case. The news comes from the daily Claude task, not from `signals.py`, so it is not saved in `latest.txt` or `signal_reports/`.
 - **Short-history symbols** (recent listings) are skipped until they have 60 weeks of data.
 - **Assumptions:** "SKDJ reaches 75" uses the K line, and the RSI MA is a 14-period simple moving average. Both can be changed in the settings above.
