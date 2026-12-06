@@ -1,20 +1,17 @@
-SIGNAL REPORT  2026-12-05 08:37 (local time)
+SIGNAL REPORT  2026-12-06 08:37 (local time)
 Scanned 91 symbols: 89 evaluated, 2 without usable data
 ==============================================================================
 
-BUY - all 5 conditions met (2)
-  FX_IDC:USDMYR          close       4.17 (as of 2026-12-04)  wK/D 73/65  dK/D 70/68  wRSI 67
+BUY - all 5 conditions met (1)
   NASDAQ:AMZN            close     254.52 (as of 2026-12-04)  wK/D 53/52  dK/D 64/61  wRSI 51
 
-SELL (44)
+SELL (43)
   SP:SPX                 close    7297.07 (as of 2026-12-04)  wK/D 32/28  dK/D 84/83  wRSI 46
       -> Sell-2 (daily K >= 75)
   NASDAQ:QQQ             close     654.41 (as of 2026-12-04)  wK/D 22/19  dK/D 79/77  wRSI 44
       -> Sell-2 (daily K >= 75)
-  BITSTAMP:BTCUSD        close   52760.89 (as of 2026-12-03)  wK/D 12/15  dK/D 32/37  wRSI 29
+  BITSTAMP:BTCUSD        close   45358.29 (as of 2026-12-04)  wK/D 12/15  dK/D 27/32  wRSI 25
       -> Sell-1 (weekly RSI/MACD + daily D>K)
-  TVC:GOLD               close    3820.10 (as of 2026-12-04)  wK/D 22/15  dK/D 75/62  wRSI 41
-      -> Sell-2 (daily K >= 75)
   AMEX:IWM               close     275.80 (as of 2026-12-04)  wK/D 40/30  dK/D 89/86  wRSI 48
       -> Sell-2 (daily K >= 75)
   FRED:SOFR              close       3.93 (as of 2026-12-03)  wK/D 72/78  dK/D 66/83  wRSI 62
@@ -96,14 +93,16 @@ SELL (44)
   NYSE:GLW               close     112.93 (as of 2026-12-04)  wK/D 15/12  dK/D 79/77  wRSI 42
       -> Sell-2 (daily K >= 75)
 
-CONFLICT - buy conditions AND a sell rule both true (review manually) (1)
+CONFLICT - buy conditions AND a sell rule both true (review manually) (2)
+  FX_IDC:USDMYR          close       4.19 (as of 2026-12-05)  wK/D 81/73  dK/D 77/72  wRSI 69
+      -> Sell-2 (daily K >= 75)
   NYSE:RTX               close     206.26 (as of 2026-12-04)  wK/D 67/58  dK/D 88/88  wRSI 57
       -> Sell-2 (daily K >= 75)
 
-NEAR-BUY - 4 of 5 buy conditions met (20)
+NEAR-BUY - 4 of 5 buy conditions met (21)
   AMEX:FNGU              close      19.46 (as of 2026-12-04)  wK/D 15/14  dK/D 68/66  wRSI 40
       -> weekly MACD>0 and >signal
-  CMCMARKETS:SILVER      close      46.50 (as of 2026-12-04)  wK/D 14/9  dK/D 75/61  wRSI 37
+  CMCMARKETS:SILVER      close      45.68 (as of 2026-12-04)  wK/D 13/9  dK/D 72/60  wRSI 36
       -> weekly MACD>0 and >signal
   NASDAQ:AAOI            close      39.25 (as of 2026-12-04)  wK/D 6/6  dK/D 68/68  wRSI 34
       -> weekly MACD>0 and >signal
@@ -140,6 +139,8 @@ NEAR-BUY - 4 of 5 buy conditions met (20)
   NYSE:TSM               close     358.41 (as of 2026-12-04)  wK/D 19/19  dK/D 70/69  wRSI 43
       -> weekly MACD>0 and >signal
   NYSE:VSH               close      24.68 (as of 2026-12-04)  wK/D 18/16  dK/D 75/73  wRSI 42
+      -> weekly MACD>0 and >signal
+  TVC:GOLD               close    3783.30 (as of 2026-12-04)  wK/D 21/15  dK/D 73/61  wRSI 40
       -> weekly MACD>0 and >signal
 
 NO USABLE DATA (2)
