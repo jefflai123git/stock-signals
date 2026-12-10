@@ -1,60 +1,60 @@
-SIGNAL REPORT  2026-12-09 08:37 (local time)
-Scanned 91 symbols: 89 evaluated, 2 without usable data
+SIGNAL REPORT  2026-12-10 14:02 (local time)
+Scanned 91 symbols: 88 evaluated, 3 without usable data
 ==============================================================================
 
-BUY - all 5 conditions met (1)
-  NASDAQ:AMZN            close     259.43 (as of 2026-12-08)  wK/D 56/54  dK/D 66/64  wRSI 53
-
-SELL (17)
-  TVC:GOLD               close    3792.80 (as of 2026-12-08)  wK/D 29/21  dK/D 82/78  wRSI 40
-      -> Sell-2 (daily K >= 75)
-  CMCMARKETS:SILVER      close      45.24 (as of 2026-12-08)  wK/D 17/13  dK/D 77/75  wRSI 35
-      -> Sell-2 (daily K >= 75)
-  AMEX:IWM               close     270.49 (as of 2026-12-08)  wK/D 45/38  dK/D 74/81  wRSI 45
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  FRED:SOFR              close       3.91 (as of 2026-12-07)  wK/D 54/69  dK/D 28/46  wRSI 60
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  CBOE:BOXX              close     119.34 (as of 2026-12-08)  wK/D 98/98  dK/D 96/95  wRSI 100
-      -> Sell-2 (daily K >= 75)
-  NASDAQ:UFO             close      39.56 (as of 2026-12-08)  wK/D 41/33  dK/D 77/80  wRSI 43
-      -> Sell-2 (daily K >= 75)
-  NASDAQ:RKLB            close      57.14 (as of 2026-12-08)  wK/D 35/29  dK/D 75/77  wRSI 45
-      -> Sell-2 (daily K >= 75)
-  NASDAQ:ECHO            close      94.93 (as of 2026-12-08)  wK/D 46/44  dK/D 78/73  wRSI 50
-      -> Sell-2 (daily K >= 75)
-  NASDAQ:AXON            close     397.42 (as of 2026-12-08)  wK/D 42/30  dK/D 91/88  wRSI 46
-      -> Sell-2 (daily K >= 75)
-  NYSE:RTX               close     203.59 (as of 2026-12-08)  wK/D 72/65  dK/D 75/82  wRSI 55
-      -> Sell-2 (daily K >= 75)
-  NASDAQ:META            close     660.62 (as of 2026-12-08)  wK/D 32/27  dK/D 83/80  wRSI 53
-      -> Sell-2 (daily K >= 75)
-  NASDAQ:TSLA            close     364.70 (as of 2026-12-08)  wK/D 54/56  dK/D 50/69  wRSI 48
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  NASDAQ:PLTR            close     184.42 (as of 2026-12-08)  wK/D 42/35  dK/D 86/86  wRSI 55
-      -> Sell-2 (daily K >= 75)
-  NASDAQ:QCOM            close     156.70 (as of 2026-12-08)  wK/D 34/35  dK/D 29/41  wRSI 46
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  NYSE:CCJ               close      65.38 (as of 2026-12-08)  wK/D 19/15  dK/D 77/79  wRSI 33
-      -> Sell-2 (daily K >= 75)
-  NYSE:FCX               close      52.81 (as of 2026-12-08)  wK/D 21/17  dK/D 82/82  wRSI 40
-      -> Sell-2 (daily K >= 75)
-  NASDAQ:NNE             close       7.67 (as of 2026-12-08)  wK/D 10/11  dK/D 30/42  wRSI 28
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-
-CONFLICT - buy conditions AND a sell rule both true (review manually) (0)
+BUY - all 5 conditions met (0)
   none
 
-NEAR-BUY - 4 of 5 buy conditions met (4)
-  FX_IDC:USDMYR          close       4.16 (as of 2026-12-08)  wK/D 76/71  dK/D 74/74  wRSI 65
-      -> weekly MACD hist rising
-  NASDAQ:ASML            close    1329.57 (as of 2026-12-08)  wK/D 15/14  dK/D 59/55  wRSI 39
-      -> weekly MACD>0 and >signal
-  NASDAQ:UPST            close      17.38 (as of 2026-12-08)  wK/D 15/14  dK/D 59/56  wRSI 32
-      -> weekly MACD>0 and >signal
-  NYSE:LLY               close    1424.10 (as of 2026-12-08)  wK/D 80/78  dK/D 73/71  wRSI 64
-      -> weekly MACD hist rising
+SELL (15)
+  TVC:GOLD               close    3801.80 (as of 2026-12-09)  wK/D 30/21  dK/D 82/81  wRSI 40
+      -> Sell-2 (daily K >= 75)
+  CMCMARKETS:SILVER      close      45.47 (as of 2026-12-09)  wK/D 18/13  dK/D 78/76  wRSI 36
+      -> Sell-2 (daily K >= 75)
+  FRED:SOFR              close       3.91 (as of 2026-12-08)  wK/D 54/69  dK/D 17/30  wRSI 60
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  TVC:US10Y              close       4.94 (as of 2026-12-09)  wK/D 32/33  dK/D 60/69  wRSI 54
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  TVC:US30Y              close       5.31 (as of 2026-12-09)  wK/D 27/27  dK/D 58/67  wRSI 52
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NASDAQ:RKLB            close      58.06 (as of 2026-12-09)  wK/D 36/29  dK/D 75/75  wRSI 46
+      -> Sell-2 (daily K >= 75)
+  NASDAQ:ECHO            close      96.43 (as of 2026-12-09)  wK/D 47/44  dK/D 82/77  wRSI 51
+      -> Sell-2 (daily K >= 75)
+  NASDAQ:AXON            close     409.90 (as of 2026-12-09)  wK/D 44/30  dK/D 93/91  wRSI 48
+      -> Sell-2 (daily K >= 75)
+  NASDAQ:AVAV            close     140.05 (as of 2026-12-09)  wK/D 39/24  dK/D 78/74  wRSI 49
+      -> Sell-2 (daily K >= 75)
+  NASDAQ:META            close     651.17 (as of 2026-12-09)  wK/D 31/27  dK/D 79/80  wRSI 52
+      -> Sell-2 (daily K >= 75)
+  NASDAQ:TSLA            close     349.02 (as of 2026-12-09)  wK/D 50/54  dK/D 34/51  wRSI 46
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NASDAQ:QCOM            close     160.97 (as of 2026-12-09)  wK/D 37/35  dK/D 26/31  wRSI 47
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NYSE:FCX               close      53.89 (as of 2026-12-09)  wK/D 22/17  dK/D 82/82  wRSI 41
+      -> Sell-2 (daily K >= 75)
+  NASDAQ:NNE             close       7.68 (as of 2026-12-09)  wK/D 10/11  dK/D 23/31  wRSI 28
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NYSE:VST               close     137.04 (as of 2026-12-09)  wK/D 31/26  dK/D 78/74  wRSI 48
+      -> Sell-2 (daily K >= 75)
 
-NO USABLE DATA (2)
+CONFLICT - buy conditions AND a sell rule both true (review manually) (1)
+  NASDAQ:PLTR            close     188.41 (as of 2026-12-09)  wK/D 43/35  dK/D 89/87  wRSI 56
+      -> Sell-2 (daily K >= 75)
+
+NEAR-BUY - 4 of 5 buy conditions met (5)
+  NASDAQ:AMZN            close     257.55 (as of 2026-12-09)  wK/D 55/53  dK/D 63/64  wRSI 53
+      -> daily SKDJ K>D
+  NASDAQ:COIN            close     107.39 (as of 2026-12-09)  wK/D 9/8  dK/D 41/33  wRSI 35
+      -> weekly MACD>0 and >signal
+  NASDAQ:KTOS            close      32.76 (as of 2026-12-09)  wK/D 22/17  dK/D 71/68  wRSI 37
+      -> weekly MACD>0 and >signal
+  NASDAQ:UPST            close      17.27 (as of 2026-12-09)  wK/D 15/13  dK/D 58/57  wRSI 32
+      -> weekly MACD>0 and >signal
+  NYSE:RTX               close     205.62 (as of 2026-12-09)  wK/D 74/66  dK/D 72/76  wRSI 57
+      -> daily SKDJ K>D
+
+NO USABLE DATA (3)
+  CBOE:BOXX              no data returned
   CBOE:DRAM              insufficient history (37 weeks)
   NASDAQ:SPCX            insufficient history (27 weeks)
 
