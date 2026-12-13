@@ -1,16 +1,16 @@
-SIGNAL REPORT  2026-12-12 08:32 (local time)
+SIGNAL REPORT  2026-12-13 08:32 (local time)
 Scanned 91 symbols: 89 evaluated, 2 without usable data
 ==============================================================================
 
-BUY - all 5 conditions met (0)
-  none
+BUY - all 5 conditions met (1)
+  FX_IDC:USDMYR          close       4.17 (as of 2026-12-12)  wK/D 77/74  dK/D 48/47  wRSI 65
 
 SELL (27)
   SP:SPX                 close    7066.17 (as of 2026-12-11)  wK/D 30/30  dK/D 31/45  wRSI 41
       -> Sell-1 (weekly RSI/MACD + daily D>K)
   AMEX:IWM               close     263.25 (as of 2026-12-11)  wK/D 39/36  dK/D 31/47  wRSI 42
       -> Sell-1 (weekly RSI/MACD + daily D>K)
-  CAPITALCOM:USOIL       close      76.95 (as of 2026-12-11)  wK/D 14/19  dK/D 21/28  wRSI 41
+  CAPITALCOM:USOIL       close      77.20 (as of 2026-12-11)  wK/D 15/20  dK/D 22/28  wRSI 41
       -> Sell-1 (weekly RSI/MACD + daily D>K)
   TVC:US10Y              close       4.88 (as of 2026-12-11)  wK/D 29/32  dK/D 33/46  wRSI 52
       -> Sell-1 (weekly RSI/MACD + daily D>K)
