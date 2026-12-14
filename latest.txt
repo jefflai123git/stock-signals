@@ -1,16 +1,14 @@
-SIGNAL REPORT  2026-12-13 08:32 (local time)
+SIGNAL REPORT  2026-12-14 08:32 (local time)
 Scanned 91 symbols: 89 evaluated, 2 without usable data
 ==============================================================================
 
-BUY - all 5 conditions met (1)
-  FX_IDC:USDMYR          close       4.17 (as of 2026-12-12)  wK/D 77/74  dK/D 48/47  wRSI 65
+BUY - all 5 conditions met (0)
+  none
 
-SELL (27)
+SELL (26)
   SP:SPX                 close    7066.17 (as of 2026-12-11)  wK/D 30/30  dK/D 31/45  wRSI 41
       -> Sell-1 (weekly RSI/MACD + daily D>K)
   AMEX:IWM               close     263.25 (as of 2026-12-11)  wK/D 39/36  dK/D 31/47  wRSI 42
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  CAPITALCOM:USOIL       close      77.20 (as of 2026-12-11)  wK/D 15/20  dK/D 22/28  wRSI 41
       -> Sell-1 (weekly RSI/MACD + daily D>K)
   TVC:US10Y              close       4.88 (as of 2026-12-11)  wK/D 29/32  dK/D 33/46  wRSI 52
       -> Sell-1 (weekly RSI/MACD + daily D>K)
@@ -65,7 +63,9 @@ CONFLICT - buy conditions AND a sell rule both true (review manually) (1)
   NASDAQ:META            close     687.34 (as of 2026-12-11)  wK/D 35/29  dK/D 76/76  wRSI 55
       -> Sell-2 (daily K >= 75)
 
-NEAR-BUY - 4 of 5 buy conditions met (6)
+NEAR-BUY - 4 of 5 buy conditions met (7)
+  BITSTAMP:BTCUSD        close   47602.06 (as of 2026-12-12)  wK/D 13/12  dK/D 38/35  wRSI 28
+      -> weekly MACD>0 and >signal
   NASDAQ:AVGO            close     350.80 (as of 2026-12-11)  wK/D 43/33  dK/D 60/53  wRSI 51
       -> weekly MACD>0 and >signal
   NASDAQ:MU              close     756.75 (as of 2026-12-11)  wK/D 27/21  dK/D 67/66  wRSI 47
