@@ -1,0 +1,71 @@
+SIGNAL REPORT  2026-12-16 08:32 (local time)
+Scanned 91 symbols: 89 evaluated, 2 without usable data
+==============================================================================
+
+BUY - all 5 conditions met (1)
+  FX_IDC:USDMYR          close       4.17 (as of 2026-12-15)  wK/D 77/74  dK/D 55/48  wRSI 65
+
+SELL (20)
+  SP:SPX                 close    6893.46 (as of 2026-12-15)  wK/D 22/28  dK/D 12/21  wRSI 38
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NASDAQ:QQQ             close     626.53 (as of 2026-12-15)  wK/D 22/22  dK/D 15/24  wRSI 40
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  AMEX:IWM               close     256.57 (as of 2026-12-15)  wK/D 29/36  dK/D 12/21  wRSI 39
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  TVC:US10Y              close       4.84 (as of 2026-12-15)  wK/D 23/29  dK/D 16/24  wRSI 50
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  TVC:US30Y              close       5.24 (as of 2026-12-15)  wK/D 21/24  dK/D 16/23  wRSI 49
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  CBOE:BOXX              close     119.45 (as of 2026-12-15)  wK/D 98/98  dK/D 95/96  wRSI 100
+      -> Sell-2 (daily K >= 75)
+  NASDAQ:VSAT            close      64.13 (as of 2026-12-15)  wK/D 37/38  dK/D 16/25  wRSI 48
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NASDAQ:KTOS            close      32.49 (as of 2026-12-15)  wK/D 26/21  dK/D 76/78  wRSI 37
+      -> Sell-2 (daily K >= 75)
+  NASDAQ:AXON            close     391.94 (as of 2026-12-15)  wK/D 51/41  dK/D 77/80  wRSI 46
+      -> Sell-2 (daily K >= 75)
+  NASDAQ:AAPL            close     327.68 (as of 2026-12-15)  wK/D 47/61  dK/D 12/19  wRSI 50
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NASDAQ:AMZN            close     250.87 (as of 2026-12-15)  wK/D 51/52  dK/D 24/30  wRSI 50
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NASDAQ:GOOG            close     258.92 (as of 2026-12-15)  wK/D 9/12  dK/D 15/23  wRSI 34
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NASDAQ:META            close     657.72 (as of 2026-12-15)  wK/D 45/35  dK/D 65/71  wRSI 52
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NASDAQ:MSFT            close     422.28 (as of 2026-12-15)  wK/D 11/17  dK/D 8/12  wRSI 38
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NASDAQ:QCOM            close     145.98 (as of 2026-12-15)  wK/D 25/31  dK/D 9/13  wRSI 43
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NYSE:TSM               close     317.41 (as of 2026-12-15)  wK/D 12/16  dK/D 10/15  wRSI 37
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NYSE:LLY               close    1347.48 (as of 2026-12-15)  wK/D 68/74  dK/D 18/27  wRSI 58
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NYSE:MP                close      33.18 (as of 2026-12-15)  wK/D 24/26  dK/D 18/25  wRSI 37
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NASDAQ:LUNR            close       8.71 (as of 2026-12-15)  wK/D 22/25  dK/D 14/23  wRSI 38
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  NYSE:VSH               close      22.65 (as of 2026-12-15)  wK/D 22/20  dK/D 14/23  wRSI 40
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+
+CONFLICT - buy conditions AND a sell rule both true (review manually) (0)
+  none
+
+NEAR-BUY - 4 of 5 buy conditions met (6)
+  FRED:SOFR              close       4.14 (as of 2026-12-14)  wK/D 78/73  dK/D 67/50  wRSI 72
+      -> weekly RSI<70
+  NASDAQ:AFRM            close      64.30 (as of 2026-12-15)  wK/D 34/28  dK/D 53/52  wRSI 46
+      -> weekly MACD>0 and >signal
+  NASDAQ:AVGO            close     349.95 (as of 2026-12-15)  wK/D 55/43  dK/D 70/65  wRSI 51
+      -> weekly MACD>0 and >signal
+  NASDAQ:PLTR            close     177.96 (as of 2026-12-15)  wK/D 46/40  dK/D 42/54  wRSI 53
+      -> daily SKDJ K>D
+  NASDAQ:WDC             close     313.16 (as of 2026-12-15)  wK/D 31/25  dK/D 41/40  wRSI 44
+      -> weekly MACD>0 and >signal
+  NYSE:NRG               close     100.94 (as of 2026-12-15)  wK/D 59/51  dK/D 42/42  wRSI 45
+      -> weekly MACD>0 and >signal
+
+NO USABLE DATA (2)
+  CBOE:DRAM              insufficient history (38 weeks)
+  NASDAQ:SPCX            insufficient history (28 weeks)
+
+Technical-analysis output only; not investment advice.
