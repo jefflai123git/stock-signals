@@ -1,96 +1,144 @@
-SIGNAL REPORT  2026-12-17 08:33 (local time)
-Scanned 91 symbols: 89 evaluated, 2 without usable data
+SIGNAL REPORT  2026-12-18 08:33 (local time)
+Scanned 91 symbols: 88 evaluated, 3 without usable data
 ==============================================================================
 
-BUY - all 5 conditions met (1)
-  FX_IDC:USDMYR          close       4.18 (as of 2026-12-16)  wK/D 78/75  dK/D 62/55  wRSI 66
+BUY - all 5 conditions met (5)
+  FX_IDC:USDMYR          close       4.18 (as of 2026-12-17)  wK/D 78/75  dK/D 69/62  wRSI 66
+  NASDAQ:ECHO            close      99.90 (as of 2026-12-17)  wK/D 55/47  dK/D 68/64  wRSI 54
+  NASDAQ:AMZN            close     259.43 (as of 2026-12-17)  wK/D 55/54  dK/D 40/29  wRSI 53
+  NASDAQ:META            close     703.80 (as of 2026-12-17)  wK/D 52/38  dK/D 73/68  wRSI 57
+  NASDAQ:PLTR            close     194.80 (as of 2026-12-17)  wK/D 53/43  dK/D 55/46  wRSI 58
 
-SELL (13)
-  SP:SPX                 close    6893.46 (as of 2026-12-15)  wK/D 22/28  dK/D 12/21  wRSI 38
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  AMEX:IWM               close     258.54 (as of 2026-12-16)  wK/D 31/37  dK/D 11/14  wRSI 40
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  FRED:SOFR              close       4.20 (as of 2026-12-15)  wK/D 79/73  dK/D 80/66  wRSI 74
+SELL (8)
+  FRED:SOFR              close       4.18 (as of 2026-12-16)  wK/D 78/73  dK/D 86/78  wRSI 74
       -> Sell-2 (daily K >= 75)
-  CBOE:BOXX              close     119.44 (as of 2026-12-16)  wK/D 98/98  dK/D 93/94  wRSI 100
+  CBOE:VIX               close      20.38 (as of 2026-12-17)  wK/D 35/42  dK/D 48/57  wRSI 50
+      -> Sell-1 (weekly RSI/MACD + daily D>K)
+  CBOE:BOXX              close     119.44 (as of 2026-12-17)  wK/D 98/98  dK/D 90/93  wRSI 100
       -> Sell-2 (daily K >= 75)
-  NASDAQ:VSAT            close      63.71 (as of 2026-12-16)  wK/D 37/37  dK/D 13/17  wRSI 48
+  NASDAQ:VSAT            close      62.50 (as of 2026-12-17)  wK/D 36/37  dK/D 10/13  wRSI 47
       -> Sell-1 (weekly RSI/MACD + daily D>K)
-  NASDAQ:AAPL            close     326.57 (as of 2026-12-16)  wK/D 47/61  dK/D 10/13  wRSI 50
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  NASDAQ:AMZN            close     250.29 (as of 2026-12-16)  wK/D 51/52  dK/D 24/26  wRSI 49
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  NASDAQ:MSFT            close     422.29 (as of 2026-12-16)  wK/D 11/18  dK/D 6/8  wRSI 38
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  NASDAQ:AVGO            close     360.68 (as of 2026-12-16)  wK/D 58/44  dK/D 75/70  wRSI 53
+  NASDAQ:AXON            close     414.61 (as of 2026-12-17)  wK/D 55/42  dK/D 76/75  wRSI 48
       -> Sell-2 (daily K >= 75)
-  NYSE:LLY               close    1331.11 (as of 2026-12-16)  wK/D 66/73  dK/D 14/20  wRSI 56
+  NASDAQ:MU              close     859.81 (as of 2026-12-17)  wK/D 40/29  dK/D 79/71  wRSI 53
+      -> Sell-2 (daily K >= 75)
+  NYSE:LLY               close    1325.00 (as of 2026-12-17)  wK/D 66/73  dK/D 11/14  wRSI 56
       -> Sell-1 (weekly RSI/MACD + daily D>K)
-  NASDAQ:SOFI            close      11.98 (as of 2026-12-16)  wK/D 15/20  dK/D 12/15  wRSI 34
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  NYSE:MP                close      32.52 (as of 2026-12-16)  wK/D 23/25  dK/D 14/19  wRSI 36
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
-  NASDAQ:LUNR            close       8.62 (as of 2026-12-16)  wK/D 22/25  dK/D 13/16  wRSI 38
+  NYSE:MP                close      33.20 (as of 2026-12-17)  wK/D 24/26  dK/D 14/15  wRSI 37
       -> Sell-1 (weekly RSI/MACD + daily D>K)
 
-CONFLICT - buy conditions AND a sell rule both true (review manually) (0)
-  none
+CONFLICT - buy conditions AND a sell rule both true (review manually) (1)
+  NASDAQ:AVGO            close     389.05 (as of 2026-12-17)  wK/D 61/45  dK/D 83/76  wRSI 57
+      -> Sell-2 (daily K >= 75)
 
-NEAR-BUY - 4 of 5 buy conditions met (26)
-  AMEX:SOXL              close      35.96 (as of 2026-12-16)  wK/D 10/9  dK/D 20/16  wRSI 37
+NEAR-BUY - 4 of 5 buy conditions met (52)
+  AMEX:FNGU              close      22.74 (as of 2026-12-17)  wK/D 23/18  dK/D 43/29  wRSI 45
       -> weekly MACD>0 and >signal
-  NASDAQ:AFRM            close      66.15 (as of 2026-12-16)  wK/D 36/29  dK/D 58/55  wRSI 48
+  AMEX:SOXL              close      45.10 (as of 2026-12-17)  wK/D 12/10  dK/D 42/24  wRSI 39
       -> weekly MACD>0 and >signal
-  NASDAQ:AMD             close     454.45 (as of 2026-12-16)  wK/D 27/26  dK/D 33/24  wRSI 48
+  AMEX:SPMO              close     129.13 (as of 2026-12-17)  wK/D 28/23  dK/D 40/25  wRSI 45
       -> weekly MACD>0 and >signal
-  NASDAQ:ARM             close     170.79 (as of 2026-12-16)  wK/D 15/12  dK/D 37/25  wRSI 41
+  AMEX:UUUU              close       5.58 (as of 2026-12-17)  wK/D 14/11  dK/D 25/19  wRSI 29
       -> weekly MACD>0 and >signal
-  NASDAQ:ASML            close    1329.46 (as of 2026-12-16)  wK/D 16/14  dK/D 40/34  wRSI 39
+  NASDAQ:AAOI            close      37.24 (as of 2026-12-17)  wK/D 7/6  dK/D 35/21  wRSI 34
       -> weekly MACD>0 and >signal
-  NASDAQ:AXTI            close      35.26 (as of 2026-12-16)  wK/D 15/13  dK/D 24/21  wRSI 41
+  NASDAQ:AFRM            close      68.50 (as of 2026-12-17)  wK/D 39/30  dK/D 68/60  wRSI 50
       -> weekly MACD>0 and >signal
-  NASDAQ:CEG             close     252.00 (as of 2026-12-16)  wK/D 22/20  dK/D 38/25  wRSI 48
+  NASDAQ:AMAT            close     326.57 (as of 2026-12-17)  wK/D 15/13  dK/D 39/24  wRSI 40
       -> weekly MACD>0 and >signal
-  NASDAQ:CRWV            close      47.16 (as of 2026-12-16)  wK/D 17/14  dK/D 25/17  wRSI 40
+  NASDAQ:AMD             close     507.18 (as of 2026-12-17)  wK/D 33/28  dK/D 53/35  wRSI 53
       -> weekly MACD>0 and >signal
-  NASDAQ:FORM            close      77.47 (as of 2026-12-16)  wK/D 17/15  dK/D 23/20  wRSI 41
+  NASDAQ:ARM             close     192.60 (as of 2026-12-17)  wK/D 21/14  dK/D 57/37  wRSI 45
       -> weekly MACD>0 and >signal
-  NASDAQ:LITE            close     630.44 (as of 2026-12-16)  wK/D 22/17  dK/D 61/53  wRSI 45
+  NASDAQ:ASML            close    1396.20 (as of 2026-12-17)  wK/D 19/16  dK/D 57/42  wRSI 43
       -> weekly MACD>0 and >signal
-  NASDAQ:META            close     677.91 (as of 2026-12-16)  wK/D 48/36  dK/D 67/68  wRSI 54
-      -> daily SKDJ K>D
-  NASDAQ:MRVL            close     159.15 (as of 2026-12-16)  wK/D 19/16  dK/D 52/45  wRSI 44
+  NASDAQ:ASTS            close      25.96 (as of 2026-12-17)  wK/D 11/10  dK/D 25/17  wRSI 33
       -> weekly MACD>0 and >signal
-  NASDAQ:MU              close     801.79 (as of 2026-12-16)  wK/D 37/28  dK/D 70/66  wRSI 50
+  NASDAQ:AXTI            close      38.56 (as of 2026-12-17)  wK/D 17/13  dK/D 44/28  wRSI 43
       -> weekly MACD>0 and >signal
-  NASDAQ:NBIS            close      93.40 (as of 2026-12-16)  wK/D 10/9  dK/D 20/18  wRSI 37
+  NASDAQ:CEG             close     268.03 (as of 2026-12-17)  wK/D 29/22  dK/D 57/39  wRSI 51
       -> weekly MACD>0 and >signal
-  NASDAQ:PLTR            close     182.96 (as of 2026-12-16)  wK/D 49/41  dK/D 41/45  wRSI 55
-      -> daily SKDJ K>D
-  NASDAQ:SIMO            close     156.44 (as of 2026-12-16)  wK/D 20/17  dK/D 28/22  wRSI 40
+  NASDAQ:CRDO            close     107.14 (as of 2026-12-17)  wK/D 11/10  dK/D 37/18  wRSI 40
       -> weekly MACD>0 and >signal
-  NASDAQ:TSEM            close     137.10 (as of 2026-12-16)  wK/D 16/13  dK/D 36/27  wRSI 40
+  NASDAQ:CRWV            close      51.61 (as of 2026-12-17)  wK/D 21/15  dK/D 45/27  wRSI 42
       -> weekly MACD>0 and >signal
-  NASDAQ:VICR            close     137.01 (as of 2026-12-16)  wK/D 13/12  dK/D 27/20  wRSI 41
+  NASDAQ:FORM            close      84.26 (as of 2026-12-17)  wK/D 20/16  dK/D 44/27  wRSI 44
       -> weekly MACD>0 and >signal
-  NASDAQ:WDC             close     347.80 (as of 2026-12-16)  wK/D 37/26  dK/D 56/46  wRSI 47
+  NASDAQ:GOOG            close     275.29 (as of 2026-12-17)  wK/D 15/14  dK/D 26/18  wRSI 39
       -> weekly MACD>0 and >signal
-  NYSE:BE                close     192.02 (as of 2026-12-16)  wK/D 34/28  dK/D 24/24  wRSI 47
+  NASDAQ:ICLN            close      14.92 (as of 2026-12-17)  wK/D 27/25  dK/D 37/23  wRSI 40
       -> weekly MACD>0 and >signal
-  NYSE:CIEN              close     279.42 (as of 2026-12-16)  wK/D 22/18  dK/D 43/34  wRSI 44
+  NASDAQ:INTC            close      58.59 (as of 2026-12-17)  wK/D 13/11  dK/D 35/20  wRSI 40
       -> weekly MACD>0 and >signal
-  NYSE:COHR              close     258.98 (as of 2026-12-16)  wK/D 54/41  dK/D 60/57  wRSI 49
+  NASDAQ:IREN            close      13.19 (as of 2026-12-17)  wK/D 7/7  dK/D 29/21  wRSI 32
       -> weekly MACD>0 and >signal
-  NYSE:GLW               close     105.59 (as of 2026-12-16)  wK/D 19/17  dK/D 20/18  wRSI 40
+  NASDAQ:LITE            close     699.42 (as of 2026-12-17)  wK/D 25/18  dK/D 73/61  wRSI 49
       -> weekly MACD>0 and >signal
-  NYSE:NOK               close       7.69 (as of 2026-12-16)  wK/D 23/19  dK/D 22/22  wRSI 41
+  NASDAQ:MRVL            close     176.68 (as of 2026-12-17)  wK/D 23/17  dK/D 67/53  wRSI 48
       -> weekly MACD>0 and >signal
-  NYSE:NRG               close     103.80 (as of 2026-12-16)  wK/D 62/52  dK/D 55/46  wRSI 47
+  NASDAQ:NBIS            close     102.34 (as of 2026-12-17)  wK/D 12/10  dK/D 38/24  wRSI 39
       -> weekly MACD>0 and >signal
-  NYSE:VSH               close      24.38 (as of 2026-12-16)  wK/D 26/22  dK/D 27/21  wRSI 42
+  NASDAQ:NFLX            close      60.48 (as of 2026-12-17)  wK/D 21/16  dK/D 40/40  wRSI 38
+      -> weekly MACD>0 and >signal
+  NASDAQ:NVDA            close     137.77 (as of 2026-12-17)  wK/D 12/12  dK/D 32/16  wRSI 35
+      -> weekly MACD>0 and >signal
+  NASDAQ:ONDS            close       4.22 (as of 2026-12-17)  wK/D 17/16  dK/D 37/24  wRSI 35
+      -> weekly MACD>0 and >signal
+  NASDAQ:POET            close       4.22 (as of 2026-12-17)  wK/D 22/18  dK/D 34/20  wRSI 39
+      -> weekly MACD>0 and >signal
+  NASDAQ:QCOM            close     168.01 (as of 2026-12-17)  wK/D 39/36  dK/D 41/23  wRSI 49
+      -> weekly MACD>0 and >signal
+  NASDAQ:QQQ             close     667.39 (as of 2026-12-17)  wK/D 30/25  dK/D 38/24  wRSI 47
+      -> weekly MACD>0 and >signal
+  NASDAQ:RCAT            close       2.26 (as of 2026-12-17)  wK/D 13/11  dK/D 31/21  wRSI 31
+      -> weekly MACD>0 and >signal
+  NASDAQ:SIMO            close     166.29 (as of 2026-12-17)  wK/D 23/18  dK/D 48/31  wRSI 42
+      -> weekly MACD>0 and >signal
+  NASDAQ:SNDK            close      96.55 (as of 2026-12-17)  wK/D 17/14  dK/D 39/26  wRSI 40
+      -> weekly MACD>0 and >signal
+  NASDAQ:TSEM            close     150.73 (as of 2026-12-17)  wK/D 20/14  dK/D 55/37  wRSI 43
+      -> weekly MACD>0 and >signal
+  NASDAQ:UFO             close      39.87 (as of 2026-12-17)  wK/D 48/40  dK/D 41/33  wRSI 44
+      -> weekly MACD>0 and >signal
+  NASDAQ:UPST            close      17.42 (as of 2026-12-17)  wK/D 15/14  dK/D 39/26  wRSI 33
+      -> weekly MACD>0 and >signal
+  NASDAQ:VICR            close     146.65 (as of 2026-12-17)  wK/D 16/12  dK/D 46/30  wRSI 43
+      -> weekly MACD>0 and >signal
+  NASDAQ:WDC             close     380.03 (as of 2026-12-17)  wK/D 42/28  dK/D 70/56  wRSI 50
+      -> weekly MACD>0 and >signal
+  NYSE:BE                close     212.21 (as of 2026-12-17)  wK/D 38/29  dK/D 42/29  wRSI 50
+      -> weekly MACD>0 and >signal
+  NYSE:CCJ               close      67.82 (as of 2026-12-17)  wK/D 24/19  dK/D 45/32  wRSI 37
+      -> weekly MACD>0 and >signal
+  NYSE:CIEN              close     297.93 (as of 2026-12-17)  wK/D 25/19  dK/D 60/44  wRSI 46
+      -> weekly MACD>0 and >signal
+  NYSE:COHR              close     287.37 (as of 2026-12-17)  wK/D 58/43  dK/D 70/62  wRSI 53
+      -> weekly MACD>0 and >signal
+  NYSE:FCX               close      50.49 (as of 2026-12-17)  wK/D 20/19  dK/D 23/21  wRSI 38
+      -> weekly MACD>0 and >signal
+  NYSE:GLW               close     111.99 (as of 2026-12-17)  wK/D 23/18  dK/D 41/25  wRSI 43
+      -> weekly MACD>0 and >signal
+  NYSE:NOK               close       8.15 (as of 2026-12-17)  wK/D 27/21  dK/D 42/27  wRSI 44
+      -> weekly MACD>0 and >signal
+  NYSE:NRG               close     106.11 (as of 2026-12-17)  wK/D 63/52  dK/D 67/55  wRSI 48
+      -> weekly MACD>0 and >signal
+  NYSE:OKLO              close      20.22 (as of 2026-12-17)  wK/D 14/13  dK/D 36/22  wRSI 30
+      -> weekly MACD>0 and >signal
+  NYSE:PL                close      12.29 (as of 2026-12-17)  wK/D 28/21  dK/D 58/56  wRSI 37
+      -> weekly MACD>0 and >signal
+  NYSE:TSM               close     357.07 (as of 2026-12-17)  wK/D 21/19  dK/D 37/20  wRSI 44
+      -> weekly MACD>0 and >signal
+  NYSE:VSH               close      26.45 (as of 2026-12-17)  wK/D 32/24  dK/D 47/30  wRSI 45
+      -> weekly MACD>0 and >signal
+  NYSE:VST               close     135.50 (as of 2026-12-17)  wK/D 32/27  dK/D 52/46  wRSI 48
+      -> weekly MACD>0 and >signal
+  TVC:US10Y              close       4.97 (as of 2026-12-17)  wK/D 32/32  dK/D 32/22  wRSI 55
+      -> weekly MACD>0 and >signal
+  TVC:US30Y              close       5.36 (as of 2026-12-17)  wK/D 31/28  dK/D 37/24  wRSI 54
       -> weekly MACD>0 and >signal
 
-NO USABLE DATA (2)
+NO USABLE DATA (3)
+  NASDAQ:AVAV            no data returned
   CBOE:DRAM              insufficient history (38 weeks)
   NASDAQ:SPCX            insufficient history (28 weeks)
 
