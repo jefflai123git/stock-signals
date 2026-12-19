@@ -19,11 +19,14 @@ SCHEDULE AT 8AM MALAYSIA TIME (computer clock must be on Malaysia time)
               0 8 * * *  /usr/bin/python3 /path/to/signals.py
 
 RULES (all editable in the SETTINGS block below)
-    BUY  = weekly SKDJ K > D
+    BUY  = Buy-1 OR Buy-2
+    Buy-1 = weekly SKDJ K > D
            AND weekly MACD histogram rising (this week > last week)
            AND weekly MACD line > 0 AND MACD line > signal line
            AND weekly RSI < 70
            AND daily SKDJ K > D
+    Buy-2 = daily SKDJ K crosses UP through D (yesterday K <= D, today K > D)
+           while K is at or below 25 (BUY2_LEVEL)  -> oversold bounce
     SELL = (1) weekly RSI-MA > weekly RSI
                AND weekly MACD histogram falling
                AND daily SKDJ D > K
@@ -55,6 +58,7 @@ MACD_FAST, MACD_SLOW, MACD_SIG = 5, 15, 5
 RSI_LEN = 14
 RSI_MA_LEN = 14          # length of the SMA drawn on the RSI ("RSI-based MA")
 RSI_BUY_MAX = 70
+BUY2_LEVEL = 25          # Buy-2: daily K must be at or below this on the day it crosses above D
 SELL2_LEVEL = 75
 SELL2_LINE = "K"         # "K" = fast line, "D" = slow line
 HISTORY = "5y"           # enough weeks for RSI / MA warm-up
@@ -213,6 +217,7 @@ def evaluate(daily_raw):
         "close": float(d["Close"].iloc[-1]),
         "w_K": wk.iloc[-1], "w_D": wd.iloc[-1],
         "d_K": dk.iloc[-1], "d_D": dd.iloc[-1],
+        "d_K_prev": dk.iloc[-2], "d_D_prev": dd.iloc[-2],
         "macd": dif.iloc[-1], "signal": dea.iloc[-1],
         "hist": hist.iloc[-1], "hist_prev": hist.iloc[-2],
         "w_rsi": wr.iloc[-1], "w_rsi_ma": wr_ma.iloc[-1],
@@ -231,7 +236,11 @@ def evaluate(daily_raw):
     sell2_val = v["d_K"] if SELL2_LINE.upper() == "K" else v["d_D"]
     sell2 = sell2_val >= SELL2_LEVEL
 
-    buy = all(buy_checks.values())
+    buy1 = all(buy_checks.values())
+    buy2 = (v["d_K_prev"] <= v["d_D_prev"]) and (v["d_K"] > v["d_D"]) and (v["d_K"] <= BUY2_LEVEL)
+    buy = buy1 or buy2
+    buy_rules = [n for n, f in (("Buy-1 (all 5 weekly/daily conditions)", buy1),
+                                (f"Buy-2 (daily K crossed above D, K <= {BUY2_LEVEL})", buy2)) if f]
     missing = [k_ for k_, ok in buy_checks.items() if not ok]
     sells = [n for n, f in (("Sell-1 (weekly RSI/MACD + daily D>K)", sell1),
                             (f"Sell-2 (daily {SELL2_LINE} >= {SELL2_LEVEL})", sell2)) if f]
@@ -245,7 +254,8 @@ def evaluate(daily_raw):
     else:
         signal = "-"
     v.update(status="ok", signal=signal, buy_missing="; ".join(missing),
-             sell_reason="; ".join(sells), buy_score=len(buy_checks) - len(missing))
+             sell_reason="; ".join(sells), buy_reason="; ".join(buy_rules),
+             buy1=buy1, buy2=buy2, buy_score=len(buy_checks) - len(missing))
     return v
 
 
@@ -276,16 +286,18 @@ def build_report(rows, now):
             out.append("  none")
         for r in items:
             out.append(fmt_line(r))
-            if extra and r.get(extra):
-                out.append(f"      -> {r[extra]}")
+            for key in ([extra] if isinstance(extra, str) else (extra or [])):
+                if r.get(key):
+                    out.append(f"      -> {r[key]}")
 
-    block("BUY - all 5 conditions met", [r for r in ok if r["signal"] == "BUY"])
+    block(f"BUY - Buy-1: all 5 conditions met; Buy-2: daily SKDJ K crosses above D at K <= {BUY2_LEVEL}",
+          [r for r in ok if r["signal"] == "BUY"], "buy_reason")
     block("SELL", [r for r in ok if r["signal"] == "SELL"], "sell_reason")
-    block("CONFLICT - buy conditions AND a sell rule both true (review manually)",
-          [r for r in ok if r["signal"] == "CONFLICT"], "sell_reason")
+    block("CONFLICT - a buy rule AND a sell rule both true (review manually)",
+          [r for r in ok if r["signal"] == "CONFLICT"], ["buy_reason", "sell_reason"])
     near = sorted([r for r in ok if r["signal"] == "-" and r["buy_score"] == 4],
                   key=lambda r: r["symbol"])
-    block("NEAR-BUY - 4 of 5 buy conditions met", near, "buy_missing")
+    block("NEAR-BUY - 4 of 5 Buy-1 conditions met", near, "buy_missing")
     if bad:
         out.append(f"\nNO USABLE DATA ({len(bad)})")
         for r in bad:

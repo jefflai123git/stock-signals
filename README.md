@@ -50,13 +50,17 @@ D   = MA(K, M)         -> "slow line"
 
 ## The rules
 
-**BUY** - all five must be true:
+**BUY** - either rule is enough (the rule is shown under each symbol):
 
-1. Weekly SKDJ: K above D
-2. Weekly MACD histogram rising (this week higher than last week)
-3. Weekly MACD line above zero **and** above its signal line
-4. Weekly RSI below 70
-5. Daily SKDJ: K above D
+1. **Buy-1** (the original BUY rule) - all five must be true:
+   1. Weekly SKDJ: K above D
+   2. Weekly MACD histogram rising (this week higher than last week)
+   3. Weekly MACD line above zero **and** above its signal line
+   4. Weekly RSI below 70
+   5. Daily SKDJ: K above D
+2. **Buy-2** (oversold bounce) - daily SKDJ **K crosses up through D** (the previous day K was at or below D, the latest day K is above D) **while K is at or below 25**. The weekly conditions are not required.
+
+A symbol that meets both rules is labelled "Buy-1 + Buy-2".
 
 **SELL** - either rule is enough:
 
@@ -67,10 +71,10 @@ D   = MA(K, M)         -> "slow line"
 
 | Section | Meaning |
 |---|---|
-| **BUY** | All five buy conditions are met |
+| **BUY** | Buy-1 (all five conditions) and/or Buy-2 (daily SKDJ K crosses up through D at K <= 25); the rule is shown under each symbol |
 | **SELL** | At least one sell rule is met (the rule is shown under each symbol) |
-| **CONFLICT** | A buy and a sell rule are both true; review manually |
-| **NEAR-BUY** | Four of the five buy conditions are met; the missing one is shown |
+| **CONFLICT** | A buy rule (Buy-1 or Buy-2) and a sell rule are both true; both rules are shown; review manually |
+| **NEAR-BUY** | Four of the five **Buy-1** conditions are met (and Buy-2 is not triggered); the missing one is shown |
 | **NO USABLE DATA** | Symbol returned nothing, or has fewer than 60 weeks of history |
 
 Each line shows the latest close, the data date, weekly and daily SKDJ K/D values, and the weekly RSI.
@@ -79,8 +83,8 @@ Each line shows the latest close, the data date, weekly and daily SKDJ K/D value
 
 | What | When (Malaysia time) | What it does |
 |---|---|---|
-| **Daily Claude task** ("Daily stock signals from GitHub") | every day, 08:30 | Starts the workflow, waits for it to finish (up to 10 minutes), reads `latest.txt`, compares it with the previous dated report and sends: changes, full BUY and NEAR-BUY lists, SELL count by rule, symbols without data and the data date. It does not include company news. It marks the report STALE and says why if the run failed or did not finish. |
-| **Weekly Claude task** ("Weekly stock signal summary") | every Saturday, about 09:00 | Read-only. Compares the newest report (Friday's US close) with the report from a week earlier and lists new and dropped BUY, SELL (by rule) and NEAR-BUY symbols, plus symbols that entered and left a list during the week. |
+| **Daily Claude task** ("Daily stock signals from GitHub") | every day, 08:30 | Starts the workflow, waits for it to finish (up to 10 minutes), reads `latest.txt`, compares it with the previous dated report and sends: changes, full BUY list (with Buy-1 / Buy-2 rule) and NEAR-BUY list, SELL count by rule, symbols without data and the data date. It does not include company news. It marks the report STALE and says why if the run failed or did not finish. |
+| **Weekly Claude task** ("Weekly stock signal summary") | every Saturday, about 09:00 | Read-only. Compares the newest report (Friday's US close) with the report from a week earlier and lists new and dropped BUY (by rule: Buy-1 or Buy-2), SELL (by rule) and NEAR-BUY symbols, plus symbols that entered and left a list during the week. |
 
 The workflow has no schedule of its own: GitHub's scheduler can start jobs hours late, which is why the Claude task starts it. If the Claude task cannot start a run, its message says the report is STALE and gives the cause; you can then start the workflow by hand from the **Actions** tab.
 
@@ -99,7 +103,7 @@ All settings are at the top of `signals.py`:
 
 - **Watchlist:** edit `WATCHLIST` (TradingView-style names such as `NASDAQ:NVDA`). Names that differ on Yahoo Finance are mapped in `OVERRIDES` (for example `SP:SPX` becomes `^GSPC`, `TVC:GOLD` becomes `GC=F`).
 - **Indicator settings:** `SKDJ_N`, `SKDJ_M`, `MACD_FAST`, `MACD_SLOW`, `MACD_SIG`, `RSI_LEN`, `RSI_MA_LEN`.
-- **Rule thresholds:** `RSI_BUY_MAX` (70), `SELL2_LEVEL` (75) and `SELL2_LINE` (`"K"` for the fast line or `"D"` for the slow line).
+- **Rule thresholds:** `RSI_BUY_MAX` (70), `BUY2_LEVEL` (25), `SELL2_LEVEL` (75) and `SELL2_LINE` (`"K"` for the fast line or `"D"` for the slow line).
 
 Edit the file, commit it, and the next run uses the new settings.
 
@@ -115,6 +119,7 @@ python signals.py --symbols NVDA,AAPL   # quick test
 
 - **Run time matters.** The scan must run after 00:00 UTC (08:00 Malaysia time) so the previous US session counts as a completed bar. A run started earlier shows data that is a day old. The Claude task starts it at 08:30 Malaysia time.
 - **Weekends and Mondays:** there is no new US session, so Sunday and Monday morning reports repeat Friday's data.
+- **Buy-2 is a daily-bar signal.** It fires on the first completed daily bar where K moves above D with K at or below 25, so it needs no weekly confirmation and can appear while the weekly trend is still down. It is shown in the BUY section for that day only; the next day K is usually already above D, so it drops off unless it crosses again. Assumptions: "at 25" is read as K at or below 25 on the crossing day, and the cross uses the daily chart. Both can be changed in the settings (`BUY2_LEVEL`) or the rule code.
 - **Sell-2 fires often.** In a strong uptrend, daily K stays above 75 for long stretches, so strong stocks can show SELL. Treat it as an overbought warning.
 - **Data source:** Yahoo Finance via `yfinance` is free but unofficial; occasional gaps or outages can happen. SOFR comes from FRED as a single daily value, so its SKDJ is approximate.
 - **GitHub schedules can run late**, sometimes by hours (the first scheduled run here started about 6 hours late), so the workflow has no schedule of its own. Runs started through the API start within seconds, which is why the Claude task triggers the workflow.
