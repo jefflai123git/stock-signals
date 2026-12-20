@@ -1,6 +1,6 @@
 # stock-signals
 
-A personal, fully automated **buy/sell signal scanner** for US stocks, ETFs, indices and a few macro series (about 90 symbols). Every morning it downloads fresh prices, calculates three technical indicators on both **weekly** and **daily** charts, applies a fixed set of buy and sell rules, and publishes a plain-text report. A daily Claude task then reads the report and sends you a summary of the changes and current lists.
+A personal, fully automated **buy/sell signal scanner** for US stocks, ETFs, indices and a few macro series (about 93 symbols). Every morning it downloads fresh prices, calculates three technical indicators on both **weekly** and **daily** charts, applies a fixed set of buy and sell rules, and publishes a plain-text report. A daily Claude task then reads the report and sends you a summary of the changes and current lists.
 
 > Technical-analysis output only. This is not investment advice, and the rules have not been back-tested.
 
