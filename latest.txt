@@ -1,14 +1,23 @@
-SIGNAL REPORT  2026-12-19 08:33 (local time)
+SIGNAL REPORT  2026-12-20 08:32 (local time)
 Scanned 91 symbols: 89 evaluated, 2 without usable data
 ==============================================================================
 
-BUY - all 5 conditions met (3)
-  FX_IDC:USDMYR          close       4.18 (as of 2026-12-18)  wK/D 78/75  dK/D 74/69  wRSI 66
+BUY - Buy-1: all 5 conditions met; Buy-2: daily SKDJ K crosses above D at K <= 25 (5)
+  NASDAQ:VSAT            close      64.24 (as of 2026-12-18)  wK/D 37/38  dK/D 12/12  wRSI 48
+      -> Buy-2 (daily K crossed above D, K <= 25)
   NASDAQ:AMZN            close     264.38 (as of 2026-12-18)  wK/D 58/54  dK/D 56/40  wRSI 55
+      -> Buy-1 (all 5 weekly/daily conditions)
   NASDAQ:PLTR            close     204.26 (as of 2026-12-18)  wK/D 56/43  dK/D 68/55  wRSI 60
+      -> Buy-1 (all 5 weekly/daily conditions)
+  NASDAQ:COIN            close      93.67 (as of 2026-12-18)  wK/D 7/6  dK/D 24/21  wRSI 30
+      -> Buy-2 (daily K crossed above D, K <= 25)
+  NYSE:MP                close      35.11 (as of 2026-12-18)  wK/D 29/27  dK/D 21/16  wRSI 38
+      -> Buy-2 (daily K crossed above D, K <= 25)
 
-SELL (13)
+SELL (14)
   FRED:SOFR              close       4.17 (as of 2026-12-17)  wK/D 77/72  dK/D 89/85  wRSI 73
+      -> Sell-2 (daily K >= 75)
+  FX_IDC:USDMYR          close       4.18 (as of 2026-12-19)  wK/D 84/78  dK/D 80/74  wRSI 67
       -> Sell-2 (daily K >= 75)
   CBOE:VIX               close      17.39 (as of 2026-12-18)  wK/D 32/41  dK/D 33/47  wRSI 48
       -> Sell-1 (weekly RSI/MACD + daily D>K)
@@ -35,15 +44,18 @@ SELL (13)
   NYSE:COHR              close     293.34 (as of 2026-12-18)  wK/D 58/43  dK/D 80/70  wRSI 54
       -> Sell-2 (daily K >= 75)
 
-CONFLICT - buy conditions AND a sell rule both true (review manually) (3)
+CONFLICT - a buy rule AND a sell rule both true (review manually) (3)
   NASDAQ:ECHO            close     102.04 (as of 2026-12-18)  wK/D 57/48  dK/D 77/69  wRSI 55
+      -> Buy-1 (all 5 weekly/daily conditions)
       -> Sell-2 (daily K >= 75)
   NASDAQ:META            close     712.46 (as of 2026-12-18)  wK/D 53/38  dK/D 80/73  wRSI 58
+      -> Buy-1 (all 5 weekly/daily conditions)
       -> Sell-2 (daily K >= 75)
   NASDAQ:AVGO            close     391.05 (as of 2026-12-18)  wK/D 60/44  dK/D 88/82  wRSI 57
+      -> Buy-1 (all 5 weekly/daily conditions)
       -> Sell-2 (daily K >= 75)
 
-NEAR-BUY - 4 of 5 buy conditions met (58)
+NEAR-BUY - 4 of 5 Buy-1 conditions met (57)
   AMEX:FNGU              close      23.54 (as of 2026-12-18)  wK/D 24/18  dK/D 62/43  wRSI 46
       -> weekly MACD>0 and >signal
   AMEX:SOXL              close      45.27 (as of 2026-12-18)  wK/D 12/10  dK/D 61/41  wRSI 39
@@ -52,7 +64,7 @@ NEAR-BUY - 4 of 5 buy conditions met (58)
       -> weekly MACD>0 and >signal
   AMEX:UUUU              close       5.91 (as of 2026-12-18)  wK/D 16/12  dK/D 45/28  wRSI 31
       -> weekly MACD>0 and >signal
-  CMCMARKETS:SILVER      close      43.10 (as of 2026-12-18)  wK/D 16/14  dK/D 28/25  wRSI 34
+  CMCMARKETS:SILVER      close      42.75 (as of 2026-12-18)  wK/D 15/14  dK/D 26/24  wRSI 34
       -> weekly MACD>0 and >signal
   NASDAQ:AAOI            close      35.40 (as of 2026-12-18)  wK/D 6/6  dK/D 48/33  wRSI 33
       -> weekly MACD>0 and >signal
@@ -73,8 +85,6 @@ NEAR-BUY - 4 of 5 buy conditions met (58)
   NASDAQ:AXTI            close      41.22 (as of 2026-12-18)  wK/D 19/14  dK/D 62/43  wRSI 44
       -> weekly MACD>0 and >signal
   NASDAQ:CEG             close     273.67 (as of 2026-12-18)  wK/D 31/23  dK/D 72/56  wRSI 52
-      -> weekly MACD>0 and >signal
-  NASDAQ:COIN            close      93.67 (as of 2026-12-18)  wK/D 7/6  dK/D 24/21  wRSI 30
       -> weekly MACD>0 and >signal
   NASDAQ:CRDO            close     102.41 (as of 2026-12-18)  wK/D 10/10  dK/D 53/34  wRSI 39
       -> weekly MACD>0 and >signal
