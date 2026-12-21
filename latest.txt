@@ -1,8 +1,10 @@
-SIGNAL REPORT  2026-12-20 08:32 (local time)
-Scanned 91 symbols: 89 evaluated, 2 without usable data
+SIGNAL REPORT  2026-12-21 08:32 (local time)
+Scanned 93 symbols: 89 evaluated, 4 without usable data
 ==============================================================================
 
-BUY - Buy-1: all 5 conditions met; Buy-2: daily SKDJ K crosses above D at K <= 25 (5)
+BUY - Buy-1: all 5 conditions met; Buy-2: daily SKDJ K crosses above D at K <= 25 (6)
+  FX_IDC:USDMYR          close       4.18 (as of 2026-12-18)  wK/D 78/75  dK/D 74/69  wRSI 66
+      -> Buy-1 (all 5 weekly/daily conditions)
   NASDAQ:VSAT            close      64.24 (as of 2026-12-18)  wK/D 37/38  dK/D 12/12  wRSI 48
       -> Buy-2 (daily K crossed above D, K <= 25)
   NASDAQ:AMZN            close     264.38 (as of 2026-12-18)  wK/D 58/54  dK/D 56/40  wRSI 55
@@ -14,11 +16,7 @@ BUY - Buy-1: all 5 conditions met; Buy-2: daily SKDJ K crosses above D at K <= 2
   NYSE:MP                close      35.11 (as of 2026-12-18)  wK/D 29/27  dK/D 21/16  wRSI 38
       -> Buy-2 (daily K crossed above D, K <= 25)
 
-SELL (14)
-  FRED:SOFR              close       4.17 (as of 2026-12-17)  wK/D 77/72  dK/D 89/85  wRSI 73
-      -> Sell-2 (daily K >= 75)
-  FX_IDC:USDMYR          close       4.18 (as of 2026-12-19)  wK/D 84/78  dK/D 80/74  wRSI 67
-      -> Sell-2 (daily K >= 75)
+SELL (12)
   CBOE:VIX               close      17.39 (as of 2026-12-18)  wK/D 32/41  dK/D 33/47  wRSI 48
       -> Sell-1 (weekly RSI/MACD + daily D>K)
   CBOE:BOXX              close     119.48 (as of 2026-12-18)  wK/D 98/98  dK/D 90/91  wRSI 100
@@ -55,7 +53,7 @@ CONFLICT - a buy rule AND a sell rule both true (review manually) (3)
       -> Buy-1 (all 5 weekly/daily conditions)
       -> Sell-2 (daily K >= 75)
 
-NEAR-BUY - 4 of 5 Buy-1 conditions met (57)
+NEAR-BUY - 4 of 5 Buy-1 conditions met (60)
   AMEX:FNGU              close      23.54 (as of 2026-12-18)  wK/D 24/18  dK/D 62/43  wRSI 46
       -> weekly MACD>0 and >signal
   AMEX:SOXL              close      45.27 (as of 2026-12-18)  wK/D 12/10  dK/D 61/41  wRSI 39
@@ -64,7 +62,13 @@ NEAR-BUY - 4 of 5 Buy-1 conditions met (57)
       -> weekly MACD>0 and >signal
   AMEX:UUUU              close       5.91 (as of 2026-12-18)  wK/D 16/12  dK/D 45/28  wRSI 31
       -> weekly MACD>0 and >signal
-  CMCMARKETS:SILVER      close      42.75 (as of 2026-12-18)  wK/D 15/14  dK/D 26/24  wRSI 34
+  AMEX:VOO               close     670.70 (as of 2026-12-18)  wK/D 35/33  dK/D 50/30  wRSI 48
+      -> weekly MACD>0 and >signal
+  BITSTAMP:BTCUSD        close   47046.84 (as of 2026-12-19)  wK/D 12/12  dK/D 41/33  wRSI 29
+      -> weekly MACD>0 and >signal
+  CAPITALCOM:USOIL       close      81.27 (as of 2026-12-20)  wK/D 15/14  dK/D 54/42  wRSI 45
+      -> weekly MACD>0 and >signal
+  CMCMARKETS:SILVER      close      43.60 (as of 2026-12-20)  wK/D 18/16  dK/D 32/28  wRSI 35
       -> weekly MACD>0 and >signal
   NASDAQ:AAOI            close      35.40 (as of 2026-12-18)  wK/D 6/6  dK/D 48/33  wRSI 33
       -> weekly MACD>0 and >signal
@@ -171,8 +175,10 @@ NEAR-BUY - 4 of 5 Buy-1 conditions met (57)
   TVC:US30Y              close       5.37 (as of 2026-12-18)  wK/D 32/28  dK/D 55/37  wRSI 55
       -> weekly MACD>0 and >signal
 
-NO USABLE DATA (2)
+NO USABLE DATA (4)
+  FRED:SOFR              no data returned
   CBOE:DRAM              insufficient history (38 weeks)
   NASDAQ:SPCX            insufficient history (28 weeks)
+  NASDAQ:ANT             insufficient history (5 weeks)
 
 Technical-analysis output only; not investment advice.
