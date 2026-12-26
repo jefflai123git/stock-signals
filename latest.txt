@@ -1,12 +1,12 @@
-SIGNAL REPORT  2026-12-25 08:32 (local time)
-Scanned 93 symbols: 90 evaluated, 3 without usable data
+SIGNAL REPORT  2026-12-26 08:32 (local time)
+Scanned 93 symbols: 89 evaluated, 4 without usable data
 ==============================================================================
 
 BUY - Buy-1: all 5 conditions met; Buy-2: daily SKDJ K crosses above D at K <= 25 (1)
   TVC:GOLD               close    3646.70 (as of 2026-12-24)  wK/D 31/30  dK/D 20/17  wRSI 37
       -> Buy-2 (daily K crossed above D, K <= 25)
 
-SELL (35)
+SELL (34)
   SP:SPX                 close    7430.93 (as of 2026-12-24)  wK/D 42/35  dK/D 90/84  wRSI 51
       -> Sell-2 (daily K >= 75)
   NASDAQ:QQQ             close     680.84 (as of 2026-12-24)  wK/D 42/33  dK/D 87/82  wRSI 50
@@ -45,8 +45,6 @@ SELL (35)
       -> Sell-2 (daily K >= 75)
   NASDAQ:ARM             close     184.79 (as of 2026-12-24)  wK/D 30/21  dK/D 78/81  wRSI 44
       -> Sell-2 (daily K >= 75)
-  NASDAQ:ASML            close    1344.54 (as of 2026-12-24)  wK/D 24/20  dK/D 61/67  wRSI 41
-      -> Sell-1 (weekly RSI/MACD + daily D>K)
   NASDAQ:AMAT            close     297.52 (as of 2026-12-24)  wK/D 14/13  dK/D 40/50  wRSI 37
       -> Sell-1 (weekly RSI/MACD + daily D>K)
   NASDAQ:INTC            close      57.07 (as of 2026-12-24)  wK/D 15/12  dK/D 77/77  wRSI 39
@@ -113,9 +111,9 @@ CONFLICT - a buy rule AND a sell rule both true (review manually) (10)
 NEAR-BUY - 4 of 5 Buy-1 conditions met (15)
   AMEX:UUUU              close       6.75 (as of 2026-12-24)  wK/D 26/18  dK/D 71/64  wRSI 36
       -> weekly MACD>0 and >signal
-  BITSTAMP:BTCUSD        close   46998.79 (as of 2026-12-23)  wK/D 12/12  dK/D 61/56  wRSI 29
+  BITSTAMP:BTCUSD        close   49187.50 (as of 2026-12-24)  wK/D 14/12  dK/D 69/62  wRSI 32
       -> weekly MACD>0 and >signal
-  CMCMARKETS:SILVER      close      42.75 (as of 2026-12-24)  wK/D 16/16  dK/D 30/21  wRSI 34
+  CMCMARKETS:SILVER      close      42.42 (as of 2026-12-24)  wK/D 16/15  dK/D 27/20  wRSI 33
       -> weekly MACD>0 and >signal
   NASDAQ:AFRM            close      68.82 (as of 2026-12-24)  wK/D 47/38  dK/D 75/75  wRSI 50
       -> weekly MACD>0 and >signal
@@ -142,7 +140,8 @@ NEAR-BUY - 4 of 5 Buy-1 conditions met (15)
   NYSE:SMR               close       3.03 (as of 2026-12-24)  wK/D 10/8  dK/D 37/34  wRSI 28
       -> weekly MACD>0 and >signal
 
-NO USABLE DATA (3)
+NO USABLE DATA (4)
+  NASDAQ:ASML            no data returned
   CBOE:DRAM              insufficient history (39 weeks)
   NASDAQ:SPCX            insufficient history (29 weeks)
   NASDAQ:ANT             insufficient history (6 weeks)
