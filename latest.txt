@@ -1,9 +1,10 @@
-SIGNAL REPORT  2027-01-01 08:32 (local time)
+SIGNAL REPORT  2027-01-02 08:32 (local time)
 Scanned 93 symbols: 90 evaluated, 3 without usable data
 ==============================================================================
 
-BUY - Buy-1: all 5 conditions met; Buy-2: daily SKDJ K crosses above D at K <= 25 (0)
-  none
+BUY - Buy-1: all 5 conditions met; Buy-2: daily SKDJ K crosses above D at K <= 25 (1)
+  TVC:GOLD               close    3596.70 (as of 2026-12-31)  wK/D 29/30  dK/D 18/15  wRSI 36
+      -> Buy-2 (daily K crossed above D, K <= 25)
 
 SELL (38)
   SP:SPX                 close    7265.61 (as of 2026-12-31)  wK/D 45/40  dK/D 73/85  wRSI 47
@@ -34,7 +35,7 @@ SELL (38)
       -> Sell-1 (weekly RSI/MACD + daily D>K)
   NYSE:RTX               close     207.66 (as of 2026-12-31)  wK/D 81/78  dK/D 77/81  wRSI 56
       -> Sell-2 (daily K >= 75)
-  NASDAQ:MU              close     680.03 (as of 2026-12-31)  wK/D 43/41  dK/D 10/15  wRSI 44
+  NASDAQ:MU              close     680.03 (as of 2026-12-31)  wK/D 43/41  dK/D 10/16  wRSI 44
       -> Sell-1 (weekly RSI/MACD + daily D>K)
   AMEX:FNGU              close      22.33 (as of 2026-12-31)  wK/D 42/34  dK/D 60/75  wRSI 45
       -> Sell-1 (weekly RSI/MACD + daily D>K)
@@ -88,10 +89,8 @@ CONFLICT - a buy rule AND a sell rule both true (review manually) (1)
       -> Buy-1 (all 5 weekly/daily conditions)
       -> Sell-2 (daily K >= 75)
 
-NEAR-BUY - 4 of 5 Buy-1 conditions met (3)
-  CAPITALCOM:USOIL       close      80.64 (as of 2026-12-31)  wK/D 31/20  dK/D 48/46  wRSI 45
-      -> weekly MACD>0 and >signal
-  CMCMARKETS:SILVER      close      42.54 (as of 2026-12-31)  wK/D 32/21  dK/D 38/28  wRSI 33
+NEAR-BUY - 4 of 5 Buy-1 conditions met (2)
+  CMCMARKETS:SILVER      close      42.44 (as of 2026-12-31)  wK/D 17/16  dK/D 35/27  wRSI 33
       -> weekly MACD>0 and >signal
   NYSE:MP                close      42.14 (as of 2026-12-31)  wK/D 52/40  dK/D 74/73  wRSI 47
       -> weekly MACD>0 and >signal
